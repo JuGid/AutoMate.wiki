@@ -1,3 +1,5 @@
+This page present you all command with the associated pattern working with each one.
+
 ## All commands
 
 - `alert`

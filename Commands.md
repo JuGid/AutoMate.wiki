@@ -4,6 +4,7 @@ This page present you all command with the associated pattern working with each 
 
 - `alert`
 - `click`
+- `configuration
 - `condition`
 - `cookie`
 - `create` (will be update in future version)
@@ -24,6 +25,7 @@ This page present you all command with the associated pattern working with each 
 - `reload`
 - `resize`
 - `screenshot`
+- `script`
 - `textContains`
 - `textIs`
 - `textMatches`
@@ -36,3 +38,4 @@ This page present you all command with the associated pattern working with each 
 - `use`
 - `visibilityOfAny`
 - `visibilityOf`
+- `wajax`(Wait AJAX)

@@ -4,7 +4,7 @@ This page present you all command with the associated pattern working with each 
 
 - `alert`
 - `click`
-- `configuration
+- `configuration`
 - `condition`
 - `cookie`
 - `create` (will be update in future version)

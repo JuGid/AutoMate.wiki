@@ -26,6 +26,7 @@ This page present you all command with the associated pattern working with each 
 - `resize`
 - `screenshot`
 - `script`
+- `submit`
 - `textContains`
 - `textIs`
 - `textMatches`

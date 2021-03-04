@@ -9,7 +9,7 @@ automate:
     #Is required and should not be empty
     default: chrome 
   drivers:
-    #Where you browser driver is stored
+    #Where your browser driver is stored
     #Absolute path is prefered
     chrome:
       #Is required and represent the path to the ChromeDriver itself

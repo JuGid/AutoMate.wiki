@@ -2,7 +2,7 @@
 
 This is the detailed configuration file structure : 
 
-```
+```yaml
 #Root node
 automate: 
   browser:

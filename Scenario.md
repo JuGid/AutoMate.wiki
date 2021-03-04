@@ -39,7 +39,7 @@ scenario:
        id: search
        with: AutoMate is great
     #Run the scenario in this scenario folder called 'reaload'
-    - use: main.reload
+    - use: sub.reload
     #Run the main scenario in the folder called 'reload'
-    - use: sub.realod
+    - use: main.realod
 ```

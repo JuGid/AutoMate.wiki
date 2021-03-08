@@ -33,36 +33,24 @@ The event is triggered then execute code and then print the result if everything
 
 ## Register your own listener
 
-To register your own plugin (for example, your own transformer), your class MUST extends `Automate\Transformer\AbstractTransformer` 
+To register your own plugin , your class MUST implements `Automate\AutoMateListener` 
 
 ```php 
 <?php
 
 namespace MyNamespace;
 
-use Automate\Transformer\AbstractTransformer;
+use Automate\AutoMateListener;
 
-class MyTransformer extends AbstractTransformer {
+class MyListener implements AutoMateListener{
 
-    /**
-     * Get pattern validation for lezhnev74/pasvl library
-     * 
-     * @link https://github.com/lezhnev74/pasvl
-     * @return array
-     */
-    protected function getPattern() : array;
+    public function notify(string $event, $data) : int {
+        //some actions...
+        //this is a example
+        if(is_array($data)) return AutoMateListener::STATE_REJECTED;
 
-    /**
-     * Transform $this->step into $this->driver actions.
-     * 
-     */
-    protected function transform() : void ;
-
-   /**
-    * You can also define a toString method
-    */
-    public function toString() : string;
-}
+        return AutoMateListener::STATE_RECEIVED
+    }
 ```
 
 and then register it when creating your Automate runner : 
@@ -74,20 +62,19 @@ require __DIR__.'/../vendor/autoload.php';
 
 use Automate\AutoMate;
 use Automate\AutoMateEvents;
-use MyNamespace\MyTransformer;
+use MyNamespace\MyListener;
 
 $configFile = __DIR__.'/config/config-test.yaml';
 
 $autoMate = new AutoMate($configFile);
 
-$autoMate->registerPlugin(AutoMateEvents::STEP_TRANSFORM, new MyTransformer());
+$autoMate->registerPlugin(AutoMateEvents::RUNNER_ENDS, new MyListener());
 
+// Or register on multiple events
+
+$autoMate->registerPlugin([AutoMateEvents::RUNNER_ENDS, AutoMateEvents::RUNNER_WIN], new MyListener());
 $autoMate->run('simple');
 ```
-
-You could now use your own transformer as defined in the getPattern() method.
-
-> AbstractTransformer already implements AutoMateListener interface. If you want to create your own listerner this is the class you must implements. See Automate\AutoMateListener
 
 ## All events
 

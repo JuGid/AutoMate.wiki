@@ -49,7 +49,7 @@ class MyListener implements AutoMateListener{
         //this is a example
         if(is_array($data)) return AutoMateListener::STATE_REJECTED;
 
-        return AutoMateListener::STATE_RECEIVED
+        return AutoMateListener::STATE_RECEIVED;
     }
 ```
 

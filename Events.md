@@ -46,7 +46,7 @@ class MyListener implements AutoMateListener{
 
     public function notify(string $event, $data) : int {
         //some actions...
-        //this is a example
+        //this is an example
         if(is_array($data)) return AutoMateListener::STATE_REJECTED;
 
         return AutoMateListener::STATE_RECEIVED;

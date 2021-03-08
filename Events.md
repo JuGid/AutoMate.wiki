@@ -81,25 +81,22 @@ $autoMate->run('simple');
 This is all defined events for v0.5.0 : 
 
 ```php
-class AutoMateEvents {
+class AutoMateEvents 
+{
     //When a simple scenario begins
     const RUNNER_SIMPLE_BEGIN = 'core:runner:simple:begin';
     //When a simple scenario ends
     const RUNNER_SIMPLE_END = 'core:runner:simple:end';
-
     //When a scenario with specification begins
     const RUNNER_SPEC_BEGIN = 'core:runner:spec:begin';
     //When a scenario with specification ends
     const RUNNER_SPEC_END = 'core:runner:spec:end';
-
     //When runner handle an error
     const RUNNER_ERROR = 'core:runner:error';
     //When runner handle a win
     const RUNNER_WIN = 'core:runner:win';
-
     //When the runner ends with error(s)
     const RUNNER_ENDS_ERROR = 'core:runner:end:error';
-
     //When the runner call a transformer
     const STEP_TRANSFORM = 'core:step:transform';
 }

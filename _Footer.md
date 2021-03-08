@@ -1,1 +1,1 @@
-AutoMate Wiki - v0.2.0
+AutoMate Wiki - v0.5.0

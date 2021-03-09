@@ -19,5 +19,6 @@ $driverConfiguration->headlessMode();
 Now set the driver configuration to AutoMate : 
 
 ```php
+$autoMate = new AutoMate($config);
 $autoMate->setDriverConfiguration($driverConfiguration);
 ```

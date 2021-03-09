@@ -15,3 +15,9 @@ $driverConfiguration->setServerUrl('http://localhost:4444');
 //Run the driver in headless mode only supported by chrome for the moment
 $driverConfiguration->headlessMode();
 ```
+
+Now set the driver configuration to AutoMate : 
+
+```php
+$autoMate->setDriverConfiguration($driverConfiguration);
+```

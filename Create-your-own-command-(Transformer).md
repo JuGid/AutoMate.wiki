@@ -47,7 +47,7 @@ $configFile = __DIR__.'/config/config-test.yaml';
 
 $autoMate = new AutoMate($configFile);
 
-$autoMate->registerPlugin(AutoMateEvents::STEP_TRANSFORM, new MyTransformer());
+$autoMate->registerPlugin(new MyTransformer());
 
 $autoMate->run('simple');
 ```

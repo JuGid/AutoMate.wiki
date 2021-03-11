@@ -44,6 +44,12 @@ use Automate\AutoMateListener;
 
 class MyListener implements AutoMateListener{
 
+    public function onEvent() {
+         return AutoMateEvents::RUNNER_ENDS;
+         // or
+         return [AutoMateEvents::RUNNER_ENDS, AutoMateEvents::RUNNER_WIN];
+    }
+
     public function notify(string $event, $data) : int {
         //some actions...
         //this is an example
@@ -67,12 +73,7 @@ use MyNamespace\MyListener;
 $configFile = __DIR__.'/config/config-test.yaml';
 
 $autoMate = new AutoMate($configFile);
-
-$autoMate->registerPlugin(AutoMateEvents::RUNNER_ENDS, new MyListener());
-
-// Or register on multiple events
-
-$autoMate->registerPlugin([AutoMateEvents::RUNNER_ENDS, AutoMateEvents::RUNNER_WIN], new MyListener());
+$autoMate->registerPlugin(new MyListener());
 $autoMate->run('simple');
 ```
 

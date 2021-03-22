@@ -27,5 +27,8 @@ automate:
     enable: false
     #Is required and represent the path to the directory where all logs should be stored
     folder: '/.../logs'
+  pages:
+    #Is required and represent the path to the director where all your pages are stored
+    folder: '/.../pages'
 ```
 

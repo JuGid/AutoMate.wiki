@@ -14,6 +14,7 @@ This wiki is up-to-date for the version 0.5.0. Feel free to contribute.
 - [Scenario](https://github.com/JuGid/AutoMate/wiki/Scenario)
 - [Specifications](https://github.com/JuGid/AutoMate/wiki/Specifications)
 - [Logs](https://github.com/JuGid/AutoMate/wiki/Logs)
+- [Pages](https://github.com/JuGid/AutoMate/wiki/Pages)
 
 ## Use AutoMate
 

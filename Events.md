@@ -94,6 +94,8 @@ class AutoMateEvents
     const RUNNER_SPEC_BEGIN = 'core:runner:spec:begin';
     //When a scenario with specification ends
     const RUNNER_SPEC_END = 'core:runner:spec:end';
+    //When a new line of the spec is loaded
+    const RUNNER_SPEC_LINE = 'core:runner:spec:line';
     //When runner handle an error
     const RUNNER_ERROR = 'core:runner:error';
     //When runner handle a win
@@ -102,5 +104,7 @@ class AutoMateEvents
     const RUNNER_ENDS_ERROR = 'core:runner:end:error';
     //When the runner call a transformer
     const STEP_TRANSFORM = 'core:step:transform';
+    //When transformation is complete
+    const STEP_TRANSFORM_ENDS = 'core:step:transform:end';
 }
 ```

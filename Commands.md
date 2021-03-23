@@ -56,7 +56,7 @@ Action on javascript alert
 ['alert' => ':string :in("accept", "dismiss", "isPresent")']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - alert : accept
@@ -71,7 +71,7 @@ Click on the specified element
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - click : 
@@ -91,7 +91,7 @@ Make a derivation on scenario based on a condition
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - condition :
@@ -118,7 +118,7 @@ Change configuration at runtime
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - configuration:
@@ -139,7 +139,7 @@ Create a cookie
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - cookie:
@@ -155,7 +155,7 @@ Create a new tab or window and switchTo it
 ['create' => ':string :in("tab","window")']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - create: window
@@ -174,7 +174,7 @@ Deselect the element in a <select>
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - deselect:
@@ -191,7 +191,7 @@ Exit the scenario and throw an error with the specified message
 ['exit'=>':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - exit: Scenario exit
@@ -209,7 +209,7 @@ Fill the element with text
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - fill:
@@ -229,7 +229,7 @@ Switch to a frame or iFrame
 ]]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - frame:
@@ -250,7 +250,7 @@ Get a value in an element and store it in Word scope variable with name `varname
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - get:
@@ -267,7 +267,7 @@ Go to the adress
 ['go'=>':string :url']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - go: http://github.fr
@@ -283,7 +283,7 @@ Set up the driver implicit time out.
 ['impltm'=>':number']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - impltm: 40
@@ -300,7 +300,7 @@ Wait until the element is clickable
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - isClickable:
@@ -318,7 +318,7 @@ Wait until the element is not selected
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - isNotSelected:
@@ -336,7 +336,7 @@ Wait until the element is selected
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - isSelected:
@@ -355,7 +355,7 @@ Can simulate keyboard actions on active element
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - keyboard:
@@ -384,7 +384,7 @@ Run steps for X times
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - loop:
@@ -406,7 +406,7 @@ Can simulate mouse actions
 ]]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - mouse:
@@ -422,7 +422,7 @@ Wait until the number of windows is
 ['numberOfWindows' => ':number']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - numberOfWindows: 2
@@ -439,7 +439,7 @@ Wait until the presence of all element located
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - presenceOfAll:
@@ -457,7 +457,7 @@ Wait until the presence of a specific element
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - presenceOf:
@@ -472,7 +472,7 @@ Reload the current page
 ['reload'=>'page']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - reload: page
@@ -494,7 +494,7 @@ Resize the current window
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - resize:
@@ -522,7 +522,7 @@ Take a screenshot
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - screenshot:
@@ -545,7 +545,7 @@ Execute the given script
 ['script'=>':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - script: 'return 0==1;'
@@ -564,7 +564,7 @@ Select the element
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - select:
@@ -584,7 +584,7 @@ Fill and submit the form
 ]]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - submit:
@@ -604,7 +604,7 @@ Wait until text contains the text
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - textContains:
@@ -624,7 +624,7 @@ Wait until text is the text
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - textIs:
@@ -644,7 +644,7 @@ Wait until text matches the text
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - textmatches:
@@ -660,7 +660,7 @@ Wait until window title contains
 ['titleContains' => ':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - titleContains: myTitle
@@ -674,7 +674,7 @@ Wait until window title is
 ['titleIs' => ':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - titleIs: myTitle
@@ -688,7 +688,7 @@ Wait until title matches
 ['titleMatches' => ':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - titleMatches: '/[a-zA-Z]/'
@@ -702,7 +702,7 @@ Wait until url contains
 ['urlContains' => ':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - urlContains: youtube
@@ -716,7 +716,7 @@ Wait until url is
 ['urlIs' => ':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - urlIs: https://www.youtube.com
@@ -730,7 +730,7 @@ Wait until url matches
 ['urlMatches' => ':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - urlMatches: 'youtube'
@@ -744,7 +744,7 @@ Permit to import another scenario. You can use `sub` to import a scenario that i
 ['use'=>':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - use: main.scenario
@@ -765,7 +765,7 @@ Wait until any element is visible
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - visibilityOfAny:
@@ -783,7 +783,7 @@ Wait until the element is visible
 ]
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - visibilityOf:
@@ -798,7 +798,7 @@ Wait until an ajax function to execute
 ['wajax'=>':string']
 ```
 
-_Example : _
+_Example :_
 
 ```yaml
 - wajax: 'return JQuery.active == 1;'

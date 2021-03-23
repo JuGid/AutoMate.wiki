@@ -5,3 +5,5 @@ Log files are files that store data set that fail or win when running the scenar
 ## How to enable/disable logs
 
 You can disable logs in your configuration file.
+
+> Logs are only written when a specification is used

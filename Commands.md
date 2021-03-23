@@ -67,7 +67,7 @@ Click on the specified element
 
 ```php
 ['click' => [
-    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string']
+    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string']
 ]
 ```
 
@@ -167,7 +167,7 @@ Deselect the element in a <select>
 
 ```php
 ['deselect'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string',
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
         'by'=>':string :in("value","index","text","pltext")',
         'value'=>':string or (:number :int)'
     ]
@@ -203,7 +203,7 @@ Fill the element with text
 
 ```php
 ['fill' => [
-    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string',
+    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
     'with' => ':string'
     ]
 ]
@@ -242,7 +242,7 @@ Get a value in an element and store it in Word scope variable with name `varname
 
 ```php
 ['get' =>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string',
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
         'what'=>':string :in("text","attribute")',
         'attribute?'=>':string',
         'varname'=>':string'
@@ -295,7 +295,7 @@ Wait until the element is clickable
 
 ```php
 ['isClickable'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string'
     ]
 ]
 ```
@@ -313,7 +313,7 @@ Wait until the element is not selected
 
 ```php
 ['isNotSelected'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string'
     ]
 ]
 ```
@@ -331,7 +331,7 @@ Wait until the element is selected
 
 ```php
 ['isSelected'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string'
     ]
 ]
 ```
@@ -401,7 +401,7 @@ Can simulate mouse actions
 
 ```php
 ['mouse'=>[
-    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string',
+    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
     'event'=> ':string :in("click","doubleClick","mouseDown","mouseUp","mouseMove")'
 ]]
 ```
@@ -434,7 +434,7 @@ Wait until the presence of all element located
 
 ```php
 ['presenceOfAll'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string'
     ]
 ]
 ```
@@ -452,7 +452,7 @@ Wait until the presence of a specific element
 
 ```php
 ['presenceOf'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string'
     ]
 ]
 ```
@@ -517,7 +517,7 @@ Take a screenshot
 ['screenshot' =>[
         'type'=> ':string :in("all","element")',
         'sname'=>':string',
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement") ?'=>':string'
     ]
 ]
 ```
@@ -557,7 +557,7 @@ Select the element
 
 ```php
 ['select'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string',
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
         'by'=>':string :in("value","index","text","pltext")',
         'value'=>':string or (:number :int)'
     ]
@@ -579,7 +579,7 @@ Fill and submit the form
 
 ```php
 ['submit'=>[
-    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string',
+    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
     'text'=>':string'
 ]]
 ```
@@ -598,8 +598,8 @@ Wait until text contains the text
 
 ```php
 ['textContains'=>[
-        'value'=>':string',
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
+        'value'=>':string'
     ]
 ]
 ```
@@ -618,8 +618,8 @@ Wait until text is the text
 
 ```php
 ['textIs'=>[
-        'value'=>':string',
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
+        'value'=>':string'
     ]
 ]
 ```
@@ -638,8 +638,8 @@ Wait until text matches the text
 
 ```php
 ['textMatches'=>[
-        'regexp'=>':string',
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
+        'regexp'=>':string'
     ]
 ]
 ```
@@ -760,7 +760,7 @@ Wait until any element is visible
 
 ```php
 ['visibilityOfAny'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string'
     ]
 ]
 ```
@@ -778,7 +778,7 @@ Wait until the element is visible
 
 ```php
 ['visibilityOf'=>[
-        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext")'=>':string'
+        ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string'
     ]
 ]
 ```

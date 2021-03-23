@@ -22,6 +22,7 @@ This page present you all command with the associated pattern working with each 
 - `loop`
 - `mouse`
 - `numberOfWindows`
+- `page`
 - `presenceOfAll`
 - `presenceOf`
 - `reload`

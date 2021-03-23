@@ -1,1 +1,1 @@
-AutoMate Wiki - v0.5.0 - This wiki can change at any moment
+AutoMate Wiki - v0.7.0 - This wiki can change at any moment

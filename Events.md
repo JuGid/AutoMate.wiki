@@ -16,17 +16,19 @@ ____________________________________________________________
 /_/    \_\__,_|\__\___/|_|  |_|\__,_|\__\___| 
 ____________________________________________________________
 Event : core:step:transform
+Event : core:step:transform:end
 Go at adresse http://wikipedia.fr
 Event : core:step:transform
-Create a cookie with cookieName:cookieValue
+Print : create-cookie
+Event : core:step:transform:end
+Text printed
 Event : core:step:transform
 Event : core:runner:error
-The scenario exit with message : Simple scenario just go and exit
-============================================================
-[0] The scenario exit with message : Simple scenario just go and exit
-============================================================
+The scenario exit with message : print events for wiki
 Event : core:runner:simple:end
-Event : core:runner:end:error
+============================================================
+[0] The scenario exit with message : print events for wiki
+============================================================
 ```
 
 The event is triggered then execute code and then print the result if everything went good.

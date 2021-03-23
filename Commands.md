@@ -428,6 +428,18 @@ _Example :_
 - numberOfWindows: 2
 ```
 
+### page
+
+```php
+['page' => ':string']
+```
+
+_Example :_
+
+```yaml
+- page: example.index
+```
+
 ### presenceOfAll
 
 Wait until the presence of all element located

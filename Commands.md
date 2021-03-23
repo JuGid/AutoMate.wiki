@@ -430,6 +430,8 @@ _Example :_
 
 ### page
 
+Load the page into the PageHandler
+
 ```php
 ['page' => ':string']
 ```

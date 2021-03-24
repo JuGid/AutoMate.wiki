@@ -4,6 +4,7 @@ This wiki is up-to-date for the version 0.7.0. Feel free to contribute.
 
 ## Started
 
+- [For non developer](https://github.com/JuGid/AutoMate/wiki/For-non-developer)
 - [Getting started](https://github.com/JuGid/AutoMate/wiki/Getting-started)
 - [Examples](https://github.com/JuGid/AutoMate/tree/master/example)
 

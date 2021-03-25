@@ -35,7 +35,7 @@ Yes, for data serialization. This is, as you know, not the way AutoMate uses YAM
 # Install PHP
 AutoMate can run with PHP >= v7.3.
 
-## MacOS user
+**MacOS user**
 
 Homebrew provides a great helper to install PHP. Just run `brew install php` or `brew install php@7.3` to install a specific version. 
 
@@ -59,7 +59,7 @@ $  php -v
 
 The last line should print the PHP version installed.
 
-## Linux user
+**Linux user**
 
 You're a CLI professionnal and you will use `sudo apt-get install php` to install PHP. For a specific version, you would use `sudo apt-get install php7.3`.
 
@@ -67,7 +67,7 @@ This line should print the PHP version
 ```bash
 $ php -v
 ```
-## Windows user
+**Windows user**
 
 [Find the version installer](https://windows.php.net/download/) and install PHP on your machine.
 
@@ -123,5 +123,24 @@ As I cannot detail for every browser driver, I will use chromedriver as an examp
 Go to [the chromedriver download page](https://chromedriver.chromium.org/downloads) and click on the version of Chrome you have download. Download the executable for your system.
 
 # Prepare AutoMate
+Now, we have everything we technically need. We can prepare AutoMate to run our scenario.
 
-CONSTRUCTION
+## Create a configuration file
+
+## Create the scenario
+
+## Use specification to use multiple data
+
+# Run AutoMate
+
+# Advanced features
+
+## Use variables
+
+## Use condition
+
+## Use loops
+
+## Create my own command
+
+

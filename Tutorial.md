@@ -18,3 +18,8 @@ If you want to use AutoMate, this wiki page was made for you (and if you don't t
     - Use conditions
     - Use loops
     - Create my own command
+
+# Introduction
+
+In this tutorial, we will build a scenario where we will try to get information from Google. The idea is to go to http://google.fr, search something, and get data. The goal is to use most of AutoMate features like scenario, specifications and the maximum of commands available as well as variables.
+

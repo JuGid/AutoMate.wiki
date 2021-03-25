@@ -26,3 +26,4 @@ This wiki is up-to-date for the version 0.8.0. Feel free to contribute.
 
 - [Events](https://github.com/JuGid/AutoMate/wiki/Events)
 - [Create your own command](https://github.com/JuGid/AutoMate/wiki/Create-your-own-command-(Transformer))
+- [Use your own business logic](https://github.com/JuGid/AutoMate/wiki/Business-logic)

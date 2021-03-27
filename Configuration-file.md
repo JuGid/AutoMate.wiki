@@ -30,5 +30,13 @@ automate:
   pages:
     #Is required and represent the path to the directory where all your pages are stored
     folder: '/.../pages'
+  #Only required if you use logics
+  logics:
+    #Should detail all namespaces where your Logics are stored
+    namespaces:
+      logics: 'MyNamespace\Logics'
+      others: 'MyOtherNamespace\Another\Logics'
+    #When using Logics, this defined the value when executor gets an Exception. Default value is false
+    valueAtException: false
 ```
 

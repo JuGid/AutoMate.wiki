@@ -106,5 +106,7 @@ class AutoMateEvents
     const STEP_TRANSFORM = 'core:step:transform';
     //When transformation is complete
     const STEP_TRANSFORM_ENDS = 'core:step:transform:end';
+    //When the logic executor gets exception
+    const LOGIC_EXCEPTION = 'core:logic:exception'
 }
 ```

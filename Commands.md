@@ -81,11 +81,11 @@ _Example :_
 
 ### condition
 
-Make a derivation on scenario based on a condition
+Make a derivation on scenario based on a condition. This condition can be answered by a `Logic` class.
 
 ```php
 ['condition'=> [
-    'eval'=>':string',
+    ':string :in("eval","logic")'=>':string',
     'ifTrue'=>['steps'=>':array'],
     'ifFalse'=>['steps'=>':array']
     ]

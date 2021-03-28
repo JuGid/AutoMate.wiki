@@ -1,6 +1,6 @@
 This page present you all command with the associated pattern working with each one.
 
-## All commands
+## All commands (45)
 
 - `alert`
 - `click`
@@ -12,6 +12,7 @@ This page present you all command with the associated pattern working with each 
 - `deselect`
 - `exit`
 - `fill`
+- `form`
 - `frame`
 - `get`
 - `go`
@@ -27,6 +28,7 @@ This page present you all command with the associated pattern working with each 
 - `page`
 - `presenceOfAll`
 - `presenceOf`
+- `print`
 - `reload`
 - `resize`
 - `screenshot`
@@ -55,13 +57,23 @@ This part details all pattern to use with example. You can understand how patter
 Action on javascript alert
 
 ```php
-['alert' => ':string :in("accept", "dismiss", "isPresent")']
+['alert' => [
+    'type'=>':string :in("accept", "dismiss", "isPresent", "sendKeys")',
+    'value?'=>':string'
+]]
 ```
 
 _Example :_
 
 ```yaml
-- alert : accept
+- alert : 
+    type: accept
+```
+
+```yaml
+- alert:
+    type: sendKeys
+    value: example command
 ```
 
 ### click
@@ -181,8 +193,10 @@ _Example :_
 Deselect the element in a <select>
 
 ```php
-['deselect'=>[
+['deselect'=>
+    [
         ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
+        'type'=>':string :in("checkbox", "radio", "select")',
         'by'=>':string :in("value","index","text","pltext")',
         'value'=>':string or (:number :int)'
     ]
@@ -194,6 +208,7 @@ _Example :_
 ```yaml
 - deselect:
     id: mySelect
+    type: select
     by: value
     value: 'Yes'
 ```
@@ -219,7 +234,8 @@ Fill the element with text
 ```php
 ['fill' => [
     ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
-    'with' => ':string'
+    'with' => ':string',
+    'before?' => ':string :in("clear")'
     ]
 ]
 ```
@@ -232,7 +248,31 @@ _Example :_
     with: AutoMate
 ```
 
-### frame (should change)
+```yaml
+- fill:
+    name: element
+    with: AutoMate
+    before: clear
+```
+### form
+
+Can submit a specific form
+```php
+['form'=>[
+    ':string :in("css","xpath","id","class","name","tag","linktext", "pltext", "pageElement")'=>':string',
+    'type'=>':string :in("submit")'
+]]
+```
+
+_Example :_
+
+```yaml
+- form:
+    id: myForm
+    type: submit
+```
+
+### frame
 
 Switch to a frame or iFrame
 
@@ -272,6 +312,14 @@ _Example :_
     id: element
     what: text
     varname: textElement
+```
+
+```yaml
+- get:
+    id: element
+    what: attribute
+    attribute: data-index
+    varname: attributeElement
 ```
 
 ### go
@@ -365,7 +413,7 @@ Can simulate keyboard actions on active element
 ```php
 ['keyboard'=>[
         'event'=> ':string :in("releaseKey","pressKey", "sendKeys")',
-        'keys'=> [':string *' => ':string']
+        'keys'=> ':any'
     ]
 ]
 ```
@@ -507,6 +555,20 @@ _Example :_
     id: myElement
 ```
 
+### print
+
+Print a text on terminal
+
+```php
+['print'=> ':strin']
+```
+
+_Example :_
+
+```yaml
+- print: 'my text'
+```
+
 ### reload
 
 Reload the current page
@@ -618,7 +680,7 @@ _Example :_
 
 ### submit
 
-Fill and submit the form
+Fill and submit an element
 
 ```php
 ['submit'=>[

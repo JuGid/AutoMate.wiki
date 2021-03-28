@@ -19,6 +19,7 @@ This page present you all command with the associated pattern working with each 
 - `isNotSelected`
 - `isSelected`
 - `keyboard`
+- `log`
 - `loop`
 - `mouse`
 - `numberOfWindows`
@@ -370,6 +371,20 @@ _Example :_
     event: sendKeys
     keys:
         - key1: 'myKeys'
+```
+
+### log
+
+Add a message to the message queue
+
+```php
+['log'=>':string']
+```
+
+_Example :_
+
+```yaml
+- log: the message
 ```
 
 ### loop

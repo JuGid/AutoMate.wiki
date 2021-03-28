@@ -2,52 +2,52 @@ This page present you all command with the associated pattern working with each 
 
 ## All commands (45)
 
-- `alert`
-- `click`
-- `close`
-- `condition`
-- `configuration`
-- `cookie`
-- `create`
-- `deselect`
-- `exit`
-- `fill`
-- `form`
-- `frame`
-- `get`
-- `go`
-- `impltm` (IMPLicit Time Out)
-- `isClickable`
-- `isNotSelected`
-- `isSelected`
-- `keyboard`
-- `log`
-- `loop`
-- `mouse`
-- `numberOfWindows`
-- `page`
-- `presenceOfAll`
-- `presenceOf`
-- `print`
-- `reload`
-- `resize`
-- `screenshot`
-- `script`
-- `select`
-- `submit`
-- `textContains`
-- `textIs`
-- `textMatches`
-- `titleContains`
-- `titleIs`
-- `titleMatches`
-- `urlContains`
-- `urlIs`
-- `urlMatches`
-- `use`
-- `visibilityOfAny`
-- `visibilityOf`
-- `wajax`(Wait AJAX)
+- `alert` [see](#alert)
+- `click` [see](#click)
+- `close` [see](#close)
+- `condition` [see](#close)
+- `configuration` [see](#configuration)
+- `cookie` [see](#cookie)
+- `create` [see](#create)
+- `deselect` [see](#deselect)
+- `exit` [see](#exit)
+- `fill` [see](#fill)
+- `form` [see](#form)
+- `frame` [see](#frame)
+- `get` [see](#get)
+- `go` [see](#go)
+- `impltm` (IMPLicit Time Out) [see](#impltm-implicit-time-out)
+- `isClickable` [see](#isclickable)
+- `isNotSelected` [see](#isnotselected)
+- `isSelected` [see](#isselected)
+- `keyboard` [see](#keyboard)
+- `log` [see](#log)
+- `loop` [see](#loop)
+- `mouse` [see](#mouse)
+- `numberOfWindows` [see](#numberofwindows)
+- `page` [see](#page)
+- `presenceOfAll` [see](#presenceofall)
+- `presenceOf` [see](#presenceof)
+- `print` [see](#print)
+- `reload` [see](#reload)
+- `resize` [see](#resize)
+- `screenshot` [see](#screenshot)
+- `script` [see](#script)
+- `select` [see](#select)
+- `submit` [see](#submit)
+- `textContains` [see](#textcontains)
+- `textIs` [see](#textis)
+- `textMatches` [see](#textmatches)
+- `titleContains` [see](#titlecontains)
+- `titleIs` [see](#titleis)
+- `titleMatches` [see](#titlematches)
+- `urlContains` [see](#urlcontains)
+- `urlIs` [see](#urlis)
+- `urlMatches` [see](#urlmatches)
+- `use` [see](#use)
+- `visibilityOfAny` [see](#visibilityofany)
+- `visibilityOf` [see](#visibilityof)
+- `wajax`(Wait AJAX) [see](#wajax-wait-ajax)
 
 ## Details
 

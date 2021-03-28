@@ -86,8 +86,8 @@ Make a derivation on scenario based on a condition. This condition can be answer
 ```php
 ['condition'=> [
     ':string :in("eval","logic")'=>':string',
-    'ifTrue'=>['steps'=>':array'],
-    'ifFalse'=>['steps'=>':array']
+    'correct'=>['steps'=>':array'],
+    'incorrect'=>['steps'=>':array']
     ]
 ]
 ```
@@ -97,10 +97,10 @@ _Example :_
 ```yaml
 - condition :
     eval: 'true == false'
-    ifTrue:
+    correct:
         steps:
             - go: http://youtube.fr
-    ifFalse:
+    incorrect:
         steps:
             - go: http://wikipedia.fr
 ```

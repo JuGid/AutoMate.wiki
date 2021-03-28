@@ -4,6 +4,7 @@ This page present you all command with the associated pattern working with each 
 
 - `alert`
 - `click`
+- `close`
 - `condition`
 - `configuration`
 - `cookie`
@@ -77,6 +78,19 @@ _Example :_
 ```yaml
 - click : 
     id: myElement
+```
+### close
+
+Close the current window
+
+```php
+['close' => 'window']
+```
+
+_Example :_
+
+```yaml
+- close : window
 ```
 
 ### condition

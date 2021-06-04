@@ -1,6 +1,6 @@
 Welcome to the AutoMate wiki!
 
-This wiki is up-to-date for the version 0.8.0. Feel free to contribute.
+This wiki is up-to-date for the version 0.9.0. Feel free to contribute.
 
 ## Started
 

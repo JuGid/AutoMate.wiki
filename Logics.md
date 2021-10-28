@@ -15,7 +15,7 @@ class MyLogic extends Logic
     {
         $scenario = $this->getScenarioVariable('myScenarioVariable');
         $world = $this->getWorldVariable('myWorldVariable');
-        $spec = $this->getScenarioVariable('mySpecVariable');
+        $spec = $this->getSpecVariable('mySpecVariable');
 
         $or = $this->get(Scope::SCENARIO, 'myScenarioVariable');
 

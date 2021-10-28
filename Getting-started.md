@@ -64,7 +64,7 @@ php bin/automate --scenario=scenario --config=/../config.yaml [--browser=NAME] [
 or in a shorter way :
 
 ```bash 
-php bin/automate --s scenario -c /../config.yaml [-b NAME] [-h] [-sv HTTP_ADRESSE] [-t] [-sm]
+php bin/automate -s scenario -c /../config.yaml [-b NAME] [-h] [-sv HTTP_ADRESSE] [-t] [-sm]
 ```
 
 You can also use the more php way as defined [in this example](https://github.com/JuGid/AutoMate/blob/master/example/example.php)
